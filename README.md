@@ -1,7 +1,7 @@
-# Linux Basics Notes
+## Purpose
 
-This repository contains basic Linux/Unix commands practiced using a terminal
-(MSYS2 on Windows).
+This repository documents my journey learning Linux command-line basics
+and Git version control using a Unix-like terminal on Windows.
 
 ## Commands Learned
 
@@ -11,10 +11,16 @@ This repository contains basic Linux/Unix commands practiced using a terminal
 - touch – create a file
 - mkdir – create a directory
 - mv – move or rename files
+- cp – copy files
+- rm – remove files
+- cat – display file contents
+- less – view files page by page
 
-## Example
+## Practice Exercises
 
-```bash
-mkdir demo
-touch file.txt
-mv file.txt demo/
+1. Create a folder called `practice`
+2. Create a file called `notes.txt`
+3. Write text into the file
+4. Move the file into the `practice` folder
+5. Display the file contents in the terminal
+
